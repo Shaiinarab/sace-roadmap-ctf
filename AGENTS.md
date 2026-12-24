@@ -10,7 +10,7 @@ verified: 2026-12-11
 
 # CTF Roadmap · مسیر یادگیری امنیت — agent instructions
 
-Repo `sace-roadmap-ctf` (folder `roadmaps/ctf-roadmap/`, independent git clone — the Uni
+Repo `sace-roadmap-ctf` (folder `association/roadmaps/ctf-roadmap/`, independent git clone — the Uni
 workspace is not one repo, so there is no workspace-level undo here).
 
 ## Read first (pointers, do not rediscover)
